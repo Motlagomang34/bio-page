@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bontle Motlagomang - Bio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="aboutUs.html" class="nav-link">About Us</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contactUs.html" class="nav-link">Contact Us</a>
+        <button type="button" id="darkModeToggle" aria-pressed="false">Dark Mode</button>
+    </nav>
+</header>
+
+<main id="main" class="container">
+
+    <section class="hero">
+        <img src="p2.png" alt="Portrait of Bontle Motlagomang" class="profile-img">
+
+        <div class="hero-content">
+            <h1>Welcome to My Portfolio</h1>
+            <h2>Bontle Motlagomang</h2>
+            <p>Intern Web Developer based in Rustenburg, South Africa.</p>
+
+            <p>
+                I am learning web development and building my IT skills
+                using HTML, CSS and JavaScript. My goal is to become a
+                confident systems developer and a good team member.
+            </p>
+
+            <a href="projects.html" class="btn">View Projects</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>My Projects</h2>
+        <p>Here are some of the projects I have worked on.</p>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <section class="section">
+        <h2>Contact Me</h2>
+        <p>You can send me a message using the form below.</p>
+
+        <form id="contactForm">
+
+            <label for="name">Your Name:</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                minlength="2"
+                required
+            >
+
+            <label for="email">Your Email:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+            >
+
+            <label for="topic">Topic:</label>
+            <select id="topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option value="General question">General question</option>
+                <option value="Project idea">Project idea</option>
+                <option value="Feedback">Feedback</option>
+            </select>
+
+            <label for="message">Your Message:</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message here"
+                minlength="10"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <p id="formMessage" role="status" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Bontle Motlagomang. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
